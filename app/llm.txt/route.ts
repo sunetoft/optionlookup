@@ -51,8 +51,10 @@ export async function GET() {
 - [External Import](/api/external/import-stock) — cross-site stock import (auth required)
 - [External User Exists](/api/external/user-exists) — check if a user account exists for an email
 - [Cron Renewal Reminders](/api/cron/renewal-reminders) — subscription renewal emails (cron key auth)
-- [TradeScouter Sync](/api/tradescouter/status) — cross-site stock sync (status + stocks)
-- [ThemeInvestor Sync](/api/themeinvestor/status) — cross-site stock sync (status + stocks)
+- [TradeScouter Sync](/api/tradescouter/status) — cross-site stock sync status
+- [TradeScouter Stocks](/api/tradescouter/stocks) — tickers imported from TradeScouter for the current user (auth required)
+- [ThemeInvestor Sync](/api/themeinvestor/status) — cross-site stock sync status
+- [ThemeInvestor Stocks](/api/themeinvestor/stocks) — tickers imported from ThemeInvestor for the current user (auth required)
 
 ## Links
 - [GitHub](https://github.com/sunetoft/optionlookup)
